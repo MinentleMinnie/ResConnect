@@ -285,3 +285,264 @@
     gap: 12px;
   }
 }
+
+/* HERO SECTION */
+
+.hero {
+  background-color: var(--warm-white);
+  padding: 85px 30px 100px;
+  overflow: hidden;
+}
+
+.hero-container {
+  max-width: 1200px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 70px;
+}
+
+/* HERO TEXT */
+
+.hero-label {
+  display: inline-block;
+  color: #25865F;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+  margin-bottom: 22px;
+}
+
+.hero-content h1 {
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(42px, 5vw, 64px);
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -2.5px;
+  color: var(--forest-green);
+}
+
+.hero-content h1 span {
+  color: var(--vibrant-green);
+}
+
+.hero-description {
+  color: var(--muted-text);
+  font-size: 16px;
+  line-height: 1.8;
+  max-width: 480px;
+  margin-top: 25px;
+}
+
+/* SEARCH BAR */
+
+.hero-search {
+  display: flex;
+  align-items: center;
+  background: white;
+  border: 1px solid #E3E9E3;
+  border-radius: 10px;
+  padding: 7px;
+  margin-top: 32px;
+  max-width: 500px;
+  box-shadow: 0 8px 25px rgba(18, 61, 50, 0.06);
+}
+
+.search-input {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  gap: 10px;
+  padding-left: 12px;
+  min-width: 0;
+}
+
+.search-input span {
+  font-size: 25px;
+  color: var(--vibrant-green);
+}
+
+.search-input input {
+  border: none;
+  outline: none;
+  width: 100%;
+  font-size: 13px;
+  color: var(--charcoal);
+}
+
+.search-input input::placeholder {
+  color: #A0AAA3;
+}
+
+.search-button {
+  border: none;
+  background: var(--forest-green);
+  color: white;
+  padding: 14px 24px;
+  border-radius: 7px;
+  font-weight: 600;
+  font-size: 13px;
+  transition: background 0.2s ease;
+}
+
+.search-button:hover {
+  background: var(--vibrant-green);
+}
+
+/* TRUST INDICATOR */
+
+.hero-trust {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 25px;
+}
+
+.trust-icon {
+  background: var(--soft-lime);
+  color: var(--forest-green);
+  width: 23px;
+  height: 23px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 700;
+}
+
+.hero-trust p {
+  font-size: 13px;
+  color: var(--muted-text);
+}
+
+/* HERO VISUAL */
+
+.hero-visual {
+  position: relative;
+  min-height: 420px;
+}
+
+.hero-image {
+  width: 100%;
+  height: 420px;
+  border-radius: 18px;
+  background:
+    linear-gradient(
+      to top,
+      rgba(18, 61, 50, 0.55),
+      transparent 55%
+    ),
+    url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1000')
+    center/cover;
+  position: relative;
+  z-index: 1;
+}
+
+.image-overlay {
+  position: absolute;
+  bottom: 25px;
+  left: 25px;
+  color: white;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+/* FLOATING CARD */
+
+.floating-card {
+  position: absolute;
+  bottom: 35px;
+  left: -35px;
+  z-index: 2;
+
+  display: flex;
+  align-items: center;
+  gap: 13px;
+
+  background: white;
+  padding: 17px 22px;
+  border-radius: 12px;
+
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.12);
+}
+
+.floating-icon {
+  background: #E9F5EC;
+  color: var(--forest-green);
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+}
+
+.floating-card strong {
+  color: var(--forest-green);
+  font-size: 13px;
+}
+
+.floating-card p {
+  color: var(--muted-text);
+  font-size: 11px;
+  margin-top: 4px;
+}
+
+/* DECORATIVE CIRCLE */
+
+.decorative-circle {
+  position: absolute;
+  width: 130px;
+  height: 130px;
+  background: var(--soft-lime);
+  border-radius: 50%;
+  top: -35px;
+  right: -35px;
+  z-index: 0;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 800px) {
+  .hero {
+    padding: 60px 20px;
+  }
+
+  .hero-container {
+    grid-template-columns: 1fr;
+    gap: 50px;
+  }
+
+  .hero-visual {
+    min-height: 350px;
+  }
+
+  .hero-image {
+    height: 350px;
+  }
+
+  .floating-card {
+    left: -5px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-content h1 {
+    font-size: 42px;
+  }
+
+  .hero-search {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  .search-input {
+    padding: 10px;
+  }
+}
